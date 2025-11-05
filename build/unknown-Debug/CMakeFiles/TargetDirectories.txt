@@ -1,0 +1,9 @@
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/Album.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/edit_cache.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/rebuild_cache.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/list_install_components.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/install.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/install/local.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/install/strip.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/Album_autogen_timestamp_deps.dir
+/home/charmmy/Github/QTCode/Album/build/unknown-Debug/CMakeFiles/Album_autogen.dir

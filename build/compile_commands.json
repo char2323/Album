@@ -1,0 +1,92 @@
+[
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/Album_autogen/mocs_compilation.cpp.o -c /home/charmmy/Github/QTCode/Album/build/Album_autogen/mocs_compilation.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/build/Album_autogen/mocs_compilation.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/Album_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/main.cpp.o -c /home/charmmy/Github/QTCode/Album/main.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/main.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/main.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/mainwindow.cpp.o -c /home/charmmy/Github/QTCode/Album/mainwindow.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/mainwindow.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/mainwindow.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/wizard.cpp.o -c /home/charmmy/Github/QTCode/Album/wizard.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/wizard.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/wizard.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/prosetpage.cpp.o -c /home/charmmy/Github/QTCode/Album/prosetpage.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/prosetpage.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/prosetpage.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/confirmpage.cpp.o -c /home/charmmy/Github/QTCode/Album/confirmpage.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/confirmpage.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/confirmpage.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/protree.cpp.o -c /home/charmmy/Github/QTCode/Album/protree.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/protree.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/protree.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/protreewidget.cpp.o -c /home/charmmy/Github/QTCode/Album/protreewidget.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/protreewidget.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/protreewidget.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/protreeitem.cpp.o -c /home/charmmy/Github/QTCode/Album/protreeitem.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/protreeitem.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/protreeitem.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/protreethread.cpp.o -c /home/charmmy/Github/QTCode/Album/protreethread.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/protreethread.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/protreethread.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/removeprodialog.cpp.o -c /home/charmmy/Github/QTCode/Album/removeprodialog.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/removeprodialog.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/removeprodialog.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/opentreethread.cpp.o -c /home/charmmy/Github/QTCode/Album/opentreethread.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/opentreethread.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/opentreethread.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/picshow.cpp.o -c /home/charmmy/Github/QTCode/Album/picshow.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/picshow.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/picshow.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/picbutton.cpp.o -c /home/charmmy/Github/QTCode/Album/picbutton.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/picbutton.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/picbutton.cpp.o"
+},
+{
+  "directory": "/home/charmmy/Github/QTCode/Album/build",
+  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/charmmy/Github/QTCode/Album/build/Album_autogen/include -I/home/charmmy/Github/QTCode/Album -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -g -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/Album.dir/Album_autogen/EWIEGA46WW/qrc_rc.cpp.o -c /home/charmmy/Github/QTCode/Album/build/Album_autogen/EWIEGA46WW/qrc_rc.cpp",
+  "file": "/home/charmmy/Github/QTCode/Album/build/Album_autogen/EWIEGA46WW/qrc_rc.cpp",
+  "output": "/home/charmmy/Github/QTCode/Album/build/CMakeFiles/Album.dir/Album_autogen/EWIEGA46WW/qrc_rc.cpp.o"
+}
+]

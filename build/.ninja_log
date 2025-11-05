@@ -1,0 +1,23 @@
+# ninja log v7
+2	204	1762317298178271969	Album_autogen/timestamp	f610fa413c889dbb
+2	204	1762317298178271969	Album_autogen/mocs_compilation.cpp	f610fa413c889dbb
+2	204	1762317298178271969	/home/charmmy/Github/QTCode/Album/build/Album_autogen/timestamp	f610fa413c889dbb
+2	204	1762317298178271969	/home/charmmy/Github/QTCode/Album/build/Album_autogen/mocs_compilation.cpp	f610fa413c889dbb
+204	214	1762317298195272023	Album_autogen/EWIEGA46WW/qrc_rc.cpp	6d52d23b1286583b
+204	214	1762317298195272023	/home/charmmy/Github/QTCode/Album/build/Album_autogen/EWIEGA46WW/qrc_rc.cpp	6d52d23b1286583b
+4112	4133	1762317302094284383	CMakeFiles/Album.dir/Album_autogen/EWIEGA46WW/qrc_rc.cpp.o	3941ba80f713ba46
+214	2053	1762317298196272026	CMakeFiles/Album.dir/Album_autogen/mocs_compilation.cpp.o	241126f51056429b
+1635	2857	1762317299617276535	CMakeFiles/Album.dir/confirmpage.cpp.o	bc1dfe100ed92abb
+1379	2981	1762317299361275723	CMakeFiles/Album.dir/prosetpage.cpp.o	b50f220a750cfb28
+214	1635	1762317298197311620	CMakeFiles/Album.dir/main.cpp.o	8c962aeecee55d13
+214	2167	1762317298197449044	CMakeFiles/Album.dir/mainwindow.cpp.o	401fe008160cb3d3
+215	1379	1762317298197575365	CMakeFiles/Album.dir/wizard.cpp.o	5d23c46a512e2dce
+5127	5369	1762317303109287593	Album	13b8893848383393
+2053	3569	1762317300035277861	CMakeFiles/Album.dir/protree.cpp.o	ab794156c764138
+2167	4112	1762317300149278222	CMakeFiles/Album.dir/protreewidget.cpp.o	ed48175ce7c8f549
+2972	4344	1762273068293497853	CMakeFiles/Album.dir/protreeitem.cpp.o	4659c96c06cc9c36
+3083	4777	1762273068404498617	CMakeFiles/Album.dir/protreethread.cpp.o	fe935e828cfc92f8
+2857	4050	1762317300839280409	CMakeFiles/Album.dir/removeprodialog.cpp.o	b92dd911ea15525d
+2981	4639	1762317300963280801	CMakeFiles/Album.dir/opentreethread.cpp.o	34de8f2f5ebbf449
+3569	4902	1762317301551282663	CMakeFiles/Album.dir/picshow.cpp.o	f91da45d0a84313a
+4050	5127	1762317302032284186	CMakeFiles/Album.dir/picbutton.cpp.o	18c812c5051e4091

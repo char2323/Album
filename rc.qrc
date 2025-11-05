@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pic/home.png</file>
+        <file>pic/add.png</file>
+        <file>pic/back.png</file>
+        <file>pic/check.png</file>
+        <file>pic/close.png</file>
+        <file>pic/delete.png</file>
+        <file>pic/file_open.png</file>
+        <file>pic/forward.png</file>
+        <file>pic/menu.png</file>
+        <file>pic/open.png</file>
+        <file>pic/music_off.png</file>
+        <file>pic/music.png</file>
+        <file>style/style.qss</file>
+        <file>pic/slide.png</file>
+        <file>pic/set.png</file>
+        <file>pic/pic.png</file>
+    </qresource>
+</RCC>

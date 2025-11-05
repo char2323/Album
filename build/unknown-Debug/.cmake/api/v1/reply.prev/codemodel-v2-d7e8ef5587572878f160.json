@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-6a0ddf8a2e59abd577df.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Album",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Album::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Album-Debug-765ec35781666e3d5a14.json",
+					"name" : "Album",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Album_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Album_autogen-Debug-4a0f413b5057840c0923.json",
+					"name" : "Album_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Album_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Album_autogen_timestamp_deps-Debug-49756a13d787f03ef7b7.json",
+					"name" : "Album_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/charmmy/Github/QTCode/Album/build/unknown-Debug",
+		"source" : "/home/charmmy/Github/QTCode/Album"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
